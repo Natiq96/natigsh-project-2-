@@ -1,0 +1,202 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+:root {
+  /* Fon rəngləri */
+  --bg-color: #121212;
+  --card-bg-color: #1e1e1e;
+
+  /* Mətn rəngləri */
+  --text-color: #ffffff;
+  --subtitle-color: #bbbbbb;
+
+  /* Başlıqlar */
+  --heading-color: #FF4081;
+
+  /* Naviqasiya */
+  --nav-bg-color: #1a1a1a;
+  --nav-text-color: #ffffff;
+  
+  /* Nav button */
+  --nav-button-bg: transparent;     
+  --nav-button-color: var(--nav-text-color); 
+  --nav-button-border: 1px solid transparent;
+  
+  /* Nav button aktiv vəziyyət */
+  --nav-active-bg: #FF4081;            
+  --nav-active-color: #ffffff;         
+  --nav-active-shadow: 0 4px 8px rgba(0,0,0,0.6);
+
+  /* Buttons və hover effektləri */
+  --primary-color: #4CAF50;
+  --accent-color: #FF5722;
+
+  /* Bacarıqlar / progress bar */
+  --skill-bar-color: #2196F3;
+  --skill-bar-bg: #333333;
+
+  /* Border və box-shadow rəngləri */
+  --border-color: #333333;
+  --card-shadow: rgba(0, 0, 0, 0.7);
+  --button-shadow: rgba(0, 0, 0, 0.5);
+  --home-bg-color: #1f1f1f;     
+  --about-bg-color: #242424;      
+  --skills-bg-color: #2a2a2a;    
+  --projects-bg-color: #303030;   
+  --contact-bg-color: #363636;   
+
+  /* Section başlıqları üçün vurğu rəngi */
+  --home-heading-color: #FF4081;
+  --about-heading-color: #4CAF50;
+  --skills-heading-color: #2196F3;
+  --projects-heading-color: #FF5722;
+  --contact-heading-color: #FF4081;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+    font-size: 10px;
+}
+
+section.nav{
+    width: 100%;
+    height: 10rem;
+    background-color: var(--nav-bg-color);
+    display: flex;
+    align-items: center;
+    gap: calc((100% / 6) / 2 );
+    padding: 0 4rem;
+    position: sticky;
+    top: 0;
+    border-bottom: solid 1px var(--nav-text-color);
+}
+
+.nav-child{
+    gap: 1rem;
+    display: flex;
+    align-items: center;
+    width: calc(100% / 6);
+    justify-content: center;
+    padding: 2rem 0;
+}
+
+.nav-child i{
+    font-size: 2.4rem;
+    color: var(--nav-text-color);
+}
+
+section.nav .nav-child p{
+    font-size: 2.4rem;
+    color: var(--nav-text-color);
+}
+
+.active{
+    background-color: var(--nav-active-bg);
+    color: var(--nav-active-color);
+    border-radius: 2rem;
+    box-shadow: 1px 1px 15px var(--nav-active-bg);
+}
+
+
+/* home page */
+
+section.home{
+    width: 100%;
+    padding: 4rem;
+    background-color: var(--subtitle-color);
+}
+
+.home-header-text{
+    font-size: 4.8rem;
+    font-style: "Raleway", sans-serif;
+    font-weight: 600;
+    padding: 2rem 0 6rem;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    color: var(--nav-bg-color);
+}
+
+.home-container{
+    width: 100%;
+    height: auto;
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    background-color: #303030;
+    border-radius: 2rem;
+}
+
+.home-container img{
+    width: 70rem;
+    height: 75rem;
+    border-radius: 2rem;
+}
+
+.skill-header{
+    font-size: 3.5rem;
+    color: var(--nav-active-color);
+}
+
+.home-skills{
+    height: 42rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5rem;
+    margin-top: 2rem
+}
+
+.home-skill{
+    width: 17rem;
+    height: 16rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 8rem;
+    background-color: #474747;
+    border-radius: 2rem;
+    color: var(--accent-color);
+    transition: all .7s ease-in-out;
+}
+
+.home-skill:hover {
+    transform: scale(1.2);
+    color: var(--hover-color, #f39c12);
+}
+
+/* about-page */
+.about-page{
+    width: 100%;
+    padding: 4rem;
+    background-color: var(--nav-bg-color);
+    display: flex;
+    flex-direction: column;
+}
+
+.about-header-text,.skills-header-text{
+    font-size: 4.8rem;
+    font-style: "Raleway", sans-serif;
+    font-weight: 600;
+    padding: 2rem 0 6rem;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    color: var(--nav-text-color);
+}
+
+section.skills{
+    width: 100%;
+    background-color: var(--subtitle-color);
+}
+
+.skills-header-text{
+    color: var(--nav-bg-color);
+}
+
+.img i{
+    font-size: 8rem;
+    color: red;
+}
